@@ -1,0 +1,59 @@
+
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lista de Tarefas</title>
+
+  
+    <link rel="stylesheet" href="style.css">
+
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <main class="container">
+
+        <header>
+            <h1>Lista de Compras</h1>
+
+            <div class="adicionar-tarefa">
+                <input
+                    type="text"
+                    id="tarefaInput"
+                    placeholder="Digite seu novo item..."
+                >
+
+                <button id="adicionarBtn">Adicionar</button>
+            </div>
+        </header>
+
+       
+        <section class="filtros">
+            <button data-filtro="todas">Todos</button>
+            <button data-filtro="pendentes">Pendentes</button>
+            <button data-filtro="concluidas">Concluídos</button>
+        </section>
+
+       
+        <section class="lista">
+            <ul id="listaTarefas">
+               
+            </ul>
+        </section>
+
+        <footer>
+            <p id="contadorPendentes">
+                Itens pendentes: 0
+            </p>
+
+            <button id="limparConcluidas">
+                Limpar ítens concluidos
+            </button>
+        </footer>
+
+    </main>
+
+</body>
+</html>

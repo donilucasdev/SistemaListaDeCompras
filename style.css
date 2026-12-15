@@ -1,0 +1,123 @@
+
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f2f2f2;
+}
+
+.container {
+    max-width: 600px;
+    margin: 30px auto;
+    padding: 20px;
+    background-color: white;
+    border-radius: 10px;
+}
+
+
+h1 {
+    text-align: center;
+}
+
+.adicionar-tarefa {
+    display: flex;
+    gap: 10px;
+}
+
+input {
+    flex: 1;
+    padding: 10px;
+}
+
+/* Para destacar o campo quando clico */
+input:focus {
+    outline: 2px solid rgb(29, 160, 221);
+}
+
+/* Botões */
+button {
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+    background-color: rgb(29, 160, 221);
+    color: white;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: darkblue;
+}
+
+.filtros {
+    margin: 20px 0;
+    text-align: center;
+}
+
+
+#listaTarefas {
+    padding: 0;
+    list-style: none;
+}
+
+/* Tarefas pendentes */
+.tarefa-item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 10px;
+    margin-bottom: 10px;
+    background-color: #eeeeee;
+}
+
+/* Texto da tarefa */
+.tarefa-item span {
+    flex: 1;
+}
+
+.tarefa-item.concluida {
+    background-color: #d4edda;
+}
+
+.tarefa-item.concluida span {
+    text-decoration: line-through;
+}
+
+footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+
+.btn-excluir {
+    background-color: red;
+}
+
+
+.tarefa-item {
+    animation: aparecer 0.3s;
+}
+
+@keyframes aparecer {
+    from {
+        opacity: 0;
+    }
+
+    to {
+        opacity: 1;
+    }
+}
+
+/* Responsivo */
+@media (max-width: 480px) {
+    .container {
+        margin: 10px;
+    }
+
+    .adicionar-tarefa {
+        flex-direction: column;
+    }
+
+    footer {
+        flex-direction: column;
+    }
+}
